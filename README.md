@@ -59,4 +59,4 @@ See the [installation guide](docs/installation.md) for full details.
 
 ## License
 
-Released under the [MIT License](https://opensource.org/licenses/MIT).
+Released under the [MIT License](LICENSE).
